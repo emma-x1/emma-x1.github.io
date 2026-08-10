@@ -36,7 +36,7 @@ This transformer is really a series of linear algebra transformations in a high-
         head1
         head2
         head3
-        ["..."]
+        dots["..."]
       end
       Attention --> LayerNorm_2
       LayerNorm_2 --> MLP
