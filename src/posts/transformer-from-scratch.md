@@ -7,6 +7,10 @@ categories:
 published: true
 ---
 
+<script>
+	import Mermaid from '$lib/components/Mermaid.svelte'
+</script>
+
 I've wanted to dive deeper into the fundamentals of AI for a while now - it feels a little bit magical, and a little bit wrong, to operate alongside AI without a strong understanding of how the underlying mechanisms work. Naturally, I had to write a transformer, and Neel Nanda's "[GPT-2 From Scratch](https://www.youtube.com/watch?v=dsjUDacBw8o&list=PL7m7hLIqA0hoIUPhC26ASCVs_VrqcDpAz&index=2)" was my resource of choice. My adaptation (source notebook [here](https://github.com/emma-x1/ml-from-scratch/blob/main/transformers.ipynb) - I have Andrej Karpathy's micrograd tutorial in the same repo) follows his implementation loosely, but is adapted to use fewer dependencies. I instead used only PyTorch and NumPy, loading the GPT-2 model from HuggingFace to compare and verify. 
 
 This post is meant to document my process of learning and to address some of the questions I was curious about when implementing the transformer for the first time. It includes an overview of transformer basics and some of my intuitions, followed by some of the points of interest (transformer secrets, if you will) and challenges I ran into. 
@@ -17,37 +21,37 @@ A transformer is an I/O machine - a "sequence modelling engine." We take in a st
 
 This transformer is really a series of linear algebra transformations in a high-dimensional vector space. With some simplifications made, this looks like the following diagram:
 
-```mermaid
----
-title: Full Transformer
----
-graph TD
-A(Input Text) -->  B(Input Tokens) --> Transformer
-subgraph Transformer
-  subgraph Embedding
-    Embed
-    Pos_Embed
-  end
-  subgraph Residual_Block
-    LayerNorm_1 --> Attention
-    subgraph Attention
-      head1
-      head2
-      head3
-      ...
+<Mermaid
+	chart={`
+  graph TD
+  A(Input Text) -->  B(Input Tokens) --> Transformer
+  subgraph Transformer
+    subgraph Embedding
+      Embed
+      Pos_Embed
     end
-    Attention --> LayerNorm_2
-    LayerNorm_2 --> MLP
-    subgraph MLP
+    subgraph Residual_Block
+      LayerNorm_1 --> Attention
+      subgraph Attention
+        head1
+        head2
+        head3
+        ["..."]
+      end
+      Attention --> LayerNorm_2
+      LayerNorm_2 --> MLP
+      subgraph MLP
+      end
     end
+    subgraph Unembed
+    end
+    Embedding --> Residual_Block --> Unembed
   end
-  subgraph Unembed
-  end
-  Embedding --> Residual_Block --> Unembed
-end
-Transformer --> C(Logits)
-C --> D(Next Token)
-```
+  Transformer --> C(Logits)
+  C --> D(Next Token)
+`}
+/>
+
 - Each block above within `Transformer` represents a layer - a matrix linear transformation.
 - We implement `LayerNorm`, `Embed`, `PosEmbed`, `Attention`, `MLP`, and `Unembed` layers. `LayerNorm`, `Attention`, and `MLP` are joined into `Blocks`.
   - I go through each of these layers in a lot more depth in the notebook. There's also a lot of value in practicing by writing each one for yourself!
