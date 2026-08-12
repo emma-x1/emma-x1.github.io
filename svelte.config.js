@@ -41,6 +41,6 @@ const config = {
 	},
 };
 
-config.paths = { base: process.argv.includes('dev') ? '' : '/emma-x1.github.io'}
+config.paths = { base: '' }
 
 export default config;

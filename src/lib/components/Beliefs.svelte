@@ -3,7 +3,7 @@
 </script>
 
 <h2 id="beliefs">Beliefs</h2>
-<p>A few core beliefs that I strive to embody and which shape my outlook of the world - strong beliefs, loosely held.</p>
+<p>A few core beliefs that I strive to embody and which shape my outlook of the world - these are strong beliefs, loosely held.</p>
 <ol class="beliefs">
     <BeliefComponent header="Work at that which comes naturally." body="Success comes from a spark of initial interest, plus the determination and persistence that follows." />
     <BeliefComponent header="Do it for the love of the game." body="Approach work with a foundation of joy and curiosity." />

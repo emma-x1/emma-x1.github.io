@@ -14,9 +14,9 @@
     <Divider />
     <Work />
     <Divider />
-    <!--
-    <Projects />
-    <Divider />
+    <!-- 
+        <Projects />
+        <Divider />
     -->
     <Beliefs />
     <Divider />

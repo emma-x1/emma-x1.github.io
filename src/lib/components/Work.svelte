@@ -3,7 +3,7 @@
 </script>
 
 <h2 id="work">Work</h2>
-<p>I'm lucky to have learned from the talented teams at each of my roles - see <a href="https://www.linkedin.com/in/emmaxing/"> Linkedin </a> for more.</p>
+<p>I'm lucky to have learned from the talented teams at each of my roles.</p>
 <section class="timeline">
     <WorkComponent name="TextQL" title="Member of Technical Staff" time="Jan. 2026 - Present" desc=""/>
     <WorkComponent name="RBC Borealis" title="Machine Learning Software Engineer" time="Sept. 2025 - Dec. 2025" 

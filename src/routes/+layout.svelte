@@ -63,6 +63,7 @@
 			<a href="/#projects" onclick={() => (open = false)}>Projects</a>
 			<a href="/#misc" onclick={() => (open = false)}>Misc</a>
 			<a href="/writing" onclick={() => (open = false)}>Writing</a>
+			<a href="/media" onclick={() => (open = false)}>Media</a>
 		</nav>
 	{/if}
 </header>
