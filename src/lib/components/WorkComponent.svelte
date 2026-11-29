@@ -19,15 +19,6 @@
     position: relative;
   }
 
-  .marker {
-    width: 12px;
-    height: 12px;
-    background: black;
-    border-radius: 50%;
-    margin-top: 0.4rem;
-    flex-shrink: 0;
-  }
-
   .content h3 {
     margin: 0;
     font-size: 1rem;

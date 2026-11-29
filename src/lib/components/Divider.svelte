@@ -5,11 +5,11 @@
 </script>
 
 <div class="flowers">
-    <img src={flower1}>
-    <img src={flower2}>
-    <img src={flower3}>
-    <img src={flower1}>
-    <img src={flower2}>
+    <img src={flower1} alt="">
+    <img src={flower2} alt="">
+    <img src={flower3} alt="">
+    <img src={flower1} alt="">
+    <img src={flower2} alt="">
 </div>
 
 <style>

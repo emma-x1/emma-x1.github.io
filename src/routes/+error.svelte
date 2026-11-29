@@ -10,18 +10,13 @@
         <a href="/">Try again?</a>
     </div>
     <div class="error-flowers">
-        <img src={flower1}>
-        <img src={flower2}>
-        <img src={flower3}>
+        <img src={flower1} alt="">
+        <img src={flower2} alt="">
+        <img src={flower3} alt="">
     </div>
 </div>
 
 <style>
-    :root {
-        --main-light:#F2E9E4;
-        background-color: var(--main-light);
-    }
-
     .error {
         width: 100%;
         height: 85vh;

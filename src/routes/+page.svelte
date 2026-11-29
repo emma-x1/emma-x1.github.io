@@ -26,27 +26,9 @@
 </main>
 
 <style lang="css">
-:root {
-    --main-light:#F2E9E4;
-    background-color: var(--main-light);
-}
-
 .page{
     display: flex;
     flex-direction: column;
     gap: 1rem;
 }
-
-h1 {
-    font-family: sans-serif;
-}
-
-h2 {
-    font-family: sans-serif;
-}
-
-p {
-    font-family: sans-serif;
-}
-
 </style>
